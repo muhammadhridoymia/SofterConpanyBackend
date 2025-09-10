@@ -66,6 +66,7 @@ exports.Wakeup = async (req, res) => {
   try {
     const message =req.params.message;
     console.log(" wake up message:",message)
+    res.status(200).json({message:"wakeup is successfull"})
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: "Internal Server Error" });
